@@ -1,0 +1,154 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - generic [ref=e7] [cursor=pointer]:
+            - img
+          - link "Gan Jing World" [ref=e8] [cursor=pointer]:
+            - /url: /
+            - img "Gan Jing World" [ref=e12]
+          - generic [ref=e13]:
+            - button "Browse" [ref=e14] [cursor=pointer]:
+              - generic [ref=e15]: Browse
+              - img
+            - link "GJW+" [ref=e16] [cursor=pointer]:
+              - /url: /gjwplus
+              - generic [ref=e17]: GJW+
+            - link "Kids" [ref=e18] [cursor=pointer]:
+              - /url: /gjwplus/kids
+              - generic [ref=e19]: Kids
+            - link "#Events" [ref=e20] [cursor=pointer]:
+              - /url: /hashtag/BeKindBeCool?tab=Featured&l=Contests&t=1760242491488
+              - generic [ref=e21]: "#Events"
+            - link "Live TV" [ref=e22] [cursor=pointer]:
+              - /url: /livetv
+              - generic [ref=e23]: Live TV
+        - generic [ref=e28]:
+          - textbox "Search" [ref=e30]
+          - generic [ref=e31] [cursor=pointer]:
+            - img
+        - generic [ref=e32]:
+          - button [ref=e35] [cursor=pointer]:
+            - generic [ref=e36]:
+              - img
+          - button [ref=e39] [cursor=pointer]:
+            - generic [ref=e40]:
+              - img
+          - button [ref=e43] [cursor=pointer]:
+            - generic [ref=e44]:
+              - img
+          - button [ref=e46] [cursor=pointer]:
+            - img
+          - link "SUBSCRIBE" [ref=e49] [cursor=pointer]:
+            - /url: /premium/individual
+            - generic [ref=e50]: SUBSCRIBE
+          - button "Hello Taiwan" [expanded] [ref=e52] [cursor=pointer]:
+            - img "Hello Taiwan" [ref=e56]
+    - main [ref=e58]:
+      - generic [ref=e59]:
+        - link "All collections" [ref=e61] [cursor=pointer]:
+          - /url: /channel/1grqnqph86k6RR5BYxIQS8ger1gu0c?tab=collection&subtabshowing=latest
+          - img
+          - generic [ref=e62]: All collections
+        - generic [ref=e63]:
+          - generic [ref=e64]:
+            - img
+            - heading "For later" [level=2] [ref=e65]
+          - generic [ref=e66]:
+            - button "Edit" [ref=e67] [cursor=pointer]:
+              - generic [ref=e68]: Edit
+            - generic [ref=e69]:
+              - generic [ref=e70]: Private
+              - img
+        - generic [ref=e72]:
+          - generic [ref=e73]: "3"
+          - text: Saved
+        - generic "safe html" [ref=e76]: Maxime tepidus summa exercitationem fugit conservo nemo averto deporto.
+        - generic [ref=e77]:
+          - button "Discover" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: Discover
+          - button "Shorts" [ref=e82] [cursor=pointer]:
+            - generic [ref=e83]: Shorts
+          - button "Articles" [ref=e85] [cursor=pointer]:
+            - generic [ref=e86]: Articles
+          - generic [ref=e87]:
+            - button "Reorder" [ref=e88] [cursor=pointer]
+            - generic [ref=e89] [cursor=pointer]:
+              - img
+        - generic [ref=e94]:
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - generic [ref=e98]:
+                - generic:
+                  - img
+                - 'link "Gan Jing World CEO’s Capitol Hill Speech: Putting Humanity Before Technology" [ref=e99] [cursor=pointer]':
+                  - /url: /news/1hrrermed486QuNSIlqqeWIbe10u1c
+                  - 'img "Gan Jing World CEO’s Capitol Hill Speech: Putting Humanity Before Technology" [ref=e102]'
+                  - generic [ref=e104]:
+                    - img
+              - generic [ref=e106]: "1"
+            - generic [ref=e107]:
+              - link "Gan Jing World Stories" [ref=e109] [cursor=pointer]:
+                - /url: /channel/1f5deq5t37g7GolYLR2hHjM2z1t70c
+                - img "Gan Jing World Stories" [ref=e112]
+              - generic [ref=e113]:
+                - generic [ref=e114]:
+                  - 'link "Gan Jing World CEO’s Capitol Hill Speech: Putting Humanity Before Technology" [ref=e115] [cursor=pointer]':
+                    - /url: /news/1hrrermed486QuNSIlqqeWIbe10u1c
+                    - 'heading "Gan Jing World CEO’s Capitol Hill Speech: Putting Humanity Before Technology" [level=3] [ref=e116]'
+                  - button [active] [ref=e118] [cursor=pointer]:
+                    - generic [ref=e119]:
+                      - img
+                - generic [ref=e120]:
+                  - link "Gan Jing World Stories" [ref=e121] [cursor=pointer]:
+                    - /url: /channel/1f5deq5t37g7GolYLR2hHjM2z1t70c
+                  - generic [ref=e122]: ·
+                  - generic [ref=e123]: 2 months ago
+          - generic [ref=e125]:
+            - generic [ref=e126]:
+              - generic [ref=e127]:
+                - generic:
+                  - img
+                - link "Teacher Premium Channel Features - Support Teaching with Diverse Content Tools" [ref=e128] [cursor=pointer]:
+                  - /url: /news/1gajfham91i3XP6g6CkAwrpTE1861c
+                  - img "Teacher Premium Channel Features - Support Teaching with Diverse Content Tools" [ref=e131]
+                  - generic [ref=e133]:
+                    - img
+              - generic [ref=e135]: "2"
+            - generic [ref=e136]:
+              - link "Gan Jing Campus" [ref=e138] [cursor=pointer]:
+                - /url: /channel/1gajd44mjnu6W032LeIPHJDon1p30c
+                - img "Gan Jing Campus" [ref=e141]
+              - generic [ref=e142]:
+                - link "Teacher Premium Channel Features - Support Teaching with Diverse Content Tools" [ref=e144] [cursor=pointer]:
+                  - /url: /news/1gajfham91i3XP6g6CkAwrpTE1861c
+                  - heading "Teacher Premium Channel Features - Support Teaching with Diverse Content Tools" [level=3] [ref=e145]
+                - generic [ref=e147]:
+                  - link "Gan Jing Campus" [ref=e148] [cursor=pointer]:
+                    - /url: /channel/1gajd44mjnu6W032LeIPHJDon1p30c
+                  - generic [ref=e149]: ·
+                  - generic [ref=e150]: 1 year ago
+  - alert [ref=e151]: Gan Jing World - Technology for Humanity | Video & Movie Streaming
+  - iframe
+  - generic [ref=e152]:
+    - generic [ref=e153] [cursor=pointer]:
+      - generic [ref=e154]:
+        - img
+      - generic [ref=e155]: Share
+    - generic [ref=e156] [cursor=pointer]:
+      - generic [ref=e157]:
+        - img
+      - generic [ref=e158]: Set as collection thumbnail
+    - generic [ref=e159] [cursor=pointer]:
+      - generic [ref=e160]:
+        - img
+      - generic [ref=e161]: Save to another collection
+    - generic [ref=e162] [cursor=pointer]:
+      - generic [ref=e163]:
+        - img
+      - generic [ref=e164]: Remove from For later
+```

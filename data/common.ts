@@ -1,0 +1,15 @@
+export const commonData = {
+  collectionName: "test123",
+  shareVideoTitle: "Share this video",
+  moreLikeThisTab: "More like this",
+  episodesName: "5,000 Years of Heroes - Han Xin",
+  playlistName: "Hello summer",
+  movieName: "Eternal Spring",
+  shenYunName: "shenyun",
+  youMayLike: "You may like",
+  createNewCollection: "Create new collection",
+  public: "Public",
+  name: "Name",
+  create: "Create",
+  visibility: "Visibility",
+};
